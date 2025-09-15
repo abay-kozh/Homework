@@ -1,6 +1,6 @@
 package kz.kaznu.abay.firstHomework;
 import java.util.Scanner;
-
+//homework on 16.09.2025
 public class numberOne {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
